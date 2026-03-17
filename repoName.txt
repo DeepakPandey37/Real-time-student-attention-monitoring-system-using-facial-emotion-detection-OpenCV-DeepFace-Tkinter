@@ -1,0 +1,3 @@
+Real-time student attention monitoring system using facial emotion detection — OpenCV, DeepFace, Tkinter
+
+to run ->  python main.py
